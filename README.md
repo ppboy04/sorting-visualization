@@ -20,7 +20,7 @@ Main Interface
 
 Algorithms Implemented
 
-The visualizer currently supports the following sorting algorithms:
+The visualizer currently supports the following sorting algorithms
 
 1️⃣ Bubble Sort
 
