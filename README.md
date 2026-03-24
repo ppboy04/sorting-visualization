@@ -127,7 +127,7 @@ This project is licensed under the MIT License.
 
 👨‍💻 Author
 
-Hitesh Kandari
+Pranav Passi and Sujay Gilbile
 
 Engineering Student
 Interested in Software Development, Data Visualization, and Algorithms
